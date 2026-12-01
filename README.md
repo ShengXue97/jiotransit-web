@@ -12,5 +12,26 @@ MRT routes, and an alert before your stop.
 - [Privacy policy](https://shengxue97.github.io/jiotransit-web/privacy/)
 
 Static pages served by GitHub Pages from `main`; pushing to `main` publishes
-the site. One stylesheet (`assets/site.css`) and a small script
-(`assets/nav.js`) for instant page switches.
+the site. One stylesheet (`assets/site.css`), a small script
+(`assets/nav.js`) for instant page switches, and `assets/campaign.js` for
+campaign tags.
+
+## Campaign tags on the store badges
+
+Every page loads `assets/campaign.js`, which rewrites the App Store and
+Google Play badges so the stores count each install under the campaign that
+brought the visitor (the app repo's `marketing/campaigns/README.md`):
+
+- A campaign's smart link (`https://jiotransit-api.xuecoding.workers.dev/go/<token>`)
+  sends computers here as `?c=<token>`; phones go straight to their store.
+  The token is kept for the rest of the visit (sessionStorage), because
+  `nav.js` drops the query string when it switches pages.
+- A visitor who came any other way (search, a shared link) is tagged with
+  the website's own campaign, **C0005 `c0005_ot_website`**.
+- Badges keep their plain store links in the HTML; only the script adds the
+  tags. A new badge needs nothing extra, as long as its link starts with
+  `https://apps.apple.com/sg/app/jiotransit-sg-bus-mrt/id6819054000` or
+  `https://play.google.com/store/apps/details?id=com.nimshade.jiotransit`.
+- The tag format must match the app repo's `marketing/campaigns/new_campaign.py`
+  and `backend/src/campaigns/campaignLink.ts` (channel codes, `pt=129559414`,
+  `utm_medium=social`).
