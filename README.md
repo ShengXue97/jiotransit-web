@@ -3,13 +3,18 @@
 The website for JioTransit, the Singapore bus and MRT app: live bus timings,
 MRT routes, and an alert before your stop.
 
-**Live site:** https://shengxue97.github.io/jiotransit-web/
+**Live site:** https://jiotransit.com/
 
-- [Home](https://shengxue97.github.io/jiotransit-web/)
-- [Download](https://shengxue97.github.io/jiotransit-web/beta/): App Store and Google Play badges. It keeps the
+- [Home](https://jiotransit.com/)
+- [Download](https://jiotransit.com/beta/): App Store and Google Play badges. It keeps the
   `/beta/` address because old links, QR codes and tinyurl.com/jiobeta point there.
-- [Support](https://shengxue97.github.io/jiotransit-web/support/)
-- [Privacy policy](https://shengxue97.github.io/jiotransit-web/privacy/)
+- [Support](https://jiotransit.com/support/)
+- [Privacy policy](https://jiotransit.com/privacy/)
+
+The address is `jiotransit.com` (the `CNAME` file; its DNS is on Cloudflare).
+GitHub sends the old address, https://shengxue97.github.io/jiotransit-web/ and
+every page under it, on to it. Never delete `CNAME`: links, store listings and
+QR codes use both addresses.
 
 Static pages served by GitHub Pages from `main`; pushing to `main` publishes
 the site. One stylesheet (`assets/site.css`), a small script
