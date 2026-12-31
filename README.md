@@ -34,6 +34,13 @@ campaign tags.
   "best", nothing the store listings don't say.
 - In Cloudflare, AI Crawl Control blocks no crawler.
 
+## What a shared link looks like
+
+Each page has its own title, line and 1200 × 630 picture (`assets/share-*.jpg`) for
+Telegram, WhatsApp, Facebook, X, iMessage and the like, in the Open Graph and Twitter
+tags of its head. Apps keep an old picture for days: give a changed one a new name.
+`assets/getoff.jpg` was the picture before; links shared then still show it.
+
 ## Campaign tags on the store badges
 
 Every page loads `assets/campaign.js`, which rewrites the App Store and
