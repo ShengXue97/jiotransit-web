@@ -16,6 +16,9 @@ GitHub sends the old address, https://shengxue97.github.io/jiotransit-web/ and
 every page under it, on to it. Never delete `CNAME`: links, store listings and
 QR codes use both addresses.
 
+`app-ads.txt` says who may sell the app's ads. AdMob reads it at the domain
+both stores name as the developer's website, so it stays at the top here.
+
 Static pages served by GitHub Pages from `main`; pushing to `main` publishes
 the site. One stylesheet (`assets/site.css`), a small script
 (`assets/nav.js`) for instant page switches, and `assets/campaign.js` for
