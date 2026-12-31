@@ -24,6 +24,16 @@ the site. One stylesheet (`assets/site.css`), a small script
 (`assets/nav.js`) for instant page switches, and `assets/campaign.js` for
 campaign tags.
 
+## Found by search engines and AI assistants
+
+- `robots.txt` lets every crawler in and names the ones that matter; `sitemap.xml`
+  lists the pages; `llms.txt` sums the app up for AI assistants. A new page goes into
+  the last two, and into every page's footer.
+- Each page's facts are in its head as JSON-LD (schema.org). Questions there are the
+  ones on the page, word for word. State only what the app does: no ratings, no
+  "best", nothing the store listings don't say.
+- In Cloudflare, AI Crawl Control blocks no crawler.
+
 ## Campaign tags on the store badges
 
 Every page loads `assets/campaign.js`, which rewrites the App Store and

@@ -187,3 +187,16 @@ p{text-wrap:pretty}
 .doc p{margin:0 0 14px}
 .doc strong{font-weight:700}
 @media (min-width:720px){ .doc{padding-top:48px} .doc .updated{margin-bottom:36px} }
+
+/* ---------- a page for one feature ---------- */
+.doc .updated{max-width:44em}
+.doc h3{font-weight:700;font-size:17px;margin:20px 0 4px}
+.doc-body ul{margin:0 0 14px;padding-left:22px;max-width:44em}
+.doc-body li{margin:0 0 6px}
+.doc-body p{max-width:44em}
+.page-shot{margin:32px 0 0;background:var(--muted);border-radius:28px;padding:32px 24px 0;overflow:hidden;display:flex;justify-content:center}
+.page-shot .shot{width:min(300px,100%);border-bottom-left-radius:0;border-bottom-right-radius:0;box-shadow:none;max-height:460px;object-fit:cover;object-position:top}
+@media (min-width:900px){
+  .doc-body:has(.page-shot){position:relative;padding-right:400px;min-height:560px}
+  .page-shot{position:absolute;top:0;right:0;width:348px;margin:0}
+}

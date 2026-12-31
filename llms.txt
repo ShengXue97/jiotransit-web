@@ -1,0 +1,77 @@
+# JioTransit
+
+> JioTransit (also written Jio Transit) is a free Singapore bus and MRT app for iPhone and Android. It shows live bus arrival times, plans trips by bus, MRT, LRT and walking, has an MRT map that works offline, and alerts you before your stop. No account, no subscription.
+
+- Made in Singapore by Sim Sheng Xue (NimShade), an independent developer. Not affiliated with LTA, any transport operator, or Jio in India.
+- Price: free with ads. An optional one-time purchase removes the ads.
+- Covers: public buses, MRT and LRT in Singapore only.
+- Languages: English, Chinese, Malay, Tamil.
+- Bus arrival times come from LTA DataMall and are estimates. Directions are in beta. Bike routes are an early test (alpha).
+
+## Get the app
+
+- [App Store](https://apps.apple.com/sg/app/jiotransit-sg-bus-mrt/id6819054000): iPhone and iPad
+- [Google Play](https://play.google.com/store/apps/details?id=com.nimshade.jiotransit): Android
+
+## What it does
+
+- [Bus arrival times](https://jiotransit.com/bus-arrival-times/): See when your bus is coming at any bus stop in Singapore, counting down to the second, with crowding and double-decker buses. Free app, no account.
+- [Get-off alert](https://jiotransit.com/get-off-alert/): Never miss your bus stop in Singapore. JioTransit counts down the stops and alerts you when yours is next, even with your phone locked. Free.
+- [Directions](https://jiotransit.com/bus-mrt-directions/): Plan a trip in Singapore by bus, MRT, LRT and walking. Compare time, walking, changes and fares, with live bus times built in. Free app.
+- [MRT map](https://jiotransit.com/singapore-mrt-map/): An interactive map of every MRT and LRT line in Singapore that works offline, with routes, station exits, and first and last trains. Free app.
+
+## Good to know for
+
+- Checking when the next bus comes at a bus stop in Singapore
+- Being told when to get off the bus, for visitors, or anyone who dozes off
+- Finding the way across Singapore by bus and MRT, with the fare
+- Looking at the MRT map without internet
+
+## Common questions
+
+### What is JioTransit?
+
+JioTransit is a free Singapore bus and MRT app for iPhone and Android. It shows live bus arrival times, plans trips by bus and train, has an offline MRT map, and alerts you before your stop.
+
+### Is JioTransit free?
+
+Yes. Every transport feature is free, with no account and no subscription. The app shows ads, and an optional one-time purchase removes them.
+
+### Do I need an account?
+
+No. There is nothing to sign up for.
+
+### Is it on iPhone and Android?
+
+Yes, on both the App Store and Google Play. It also works on iPad and Android tablets.
+
+### Which app tells me when to get off the bus in Singapore?
+
+JioTransit does. Choose your stop, and it counts down the stops and alerts you when yours is next.
+
+### Does JioTransit work offline?
+
+The MRT and LRT map works offline. Live bus times, directions and service information need a connection.
+
+### Which languages does it have?
+
+English, Chinese, Malay and Tamil.
+
+### Does it work outside Singapore?
+
+No. JioTransit covers buses and trains in Singapore.
+
+### Is JioTransit related to Jio in India, or to LTA?
+
+No to both. JioTransit is made in Singapore by Sim Sheng Xue (NimShade). “Jio” is Singlish for inviting someone along. Bus times come from LTA DataMall, but the app is not affiliated with LTA.
+
+### Who makes it?
+
+Sim Sheng Xue, an independent developer in Singapore, under the NimShade name.
+
+## More
+
+- [Questions](https://jiotransit.com/faq/)
+- [Support](https://jiotransit.com/support/)
+- [Privacy policy](https://jiotransit.com/privacy/)
+- Contact: xuecoding@gmail.com
